@@ -1,6 +1,6 @@
 ## Grid basic usage
 
-`
+```
 # Defining a grid, initializes to zero
 grid = Grid(width=10, height=10)
 
@@ -19,4 +19,4 @@ subgrid = grid[1:3, 1:3]  # Returns another Grid instance, but with the same ref
 row = grid[0, :] # Returns Grid of height = 1, width = 10
 column = grid[:, 1] # Returns Grid of height = 10, width = 1
 
-`
+```
